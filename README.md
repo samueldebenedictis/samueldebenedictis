@@ -4,7 +4,7 @@ I write code and break code: started out hunting bugs as a QA, ended up shipping
 Currently doing that at [Facile.it](https://www.facile.it).
 
 - 🧪 QA roots: I still think in edge cases before I think in features
-- 🔭 Currently working on [La Città degli Imprevisti](https://github.com/samueldebenedictis/tesi), a digital version of a board game built with students and teachers at CFPIL Varese — my thesis project
+- 🔭 Currently working on [La Città degli Imprevisti](https://github.com/samueldebenedictis/imprevisti), a digital version of a board game built with students and teachers at CFPIL Varese — my thesis project
 - 🌱 Learning Rust
 - 🏃 When I'm not at the keyboard: trail running, mountains, music, my dogs
 - 🎓 ISTQB Foundation certified, wrapping up my CS degree at Statale Milano, better late than never
